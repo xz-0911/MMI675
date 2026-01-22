@@ -1,0 +1,584 @@
+/* home page 内容*/
+/* 顶部导航栏整体 */
+.siff-logo {
+  height: 80px;
+  width: auto;
+}
+
+/* 自定义导航高度与左右留白 */
+.custom-nav {
+  padding-left: 40px;
+  padding-right: 40px;
+  min-height: 80px;
+}
+
+/* 中间菜单项的间距 */
+.custom-nav-menu .nav-item {
+  margin: 0 24px;
+}
+
+/* 导航文字样式：黑色、斜体、类似手写感 */
+.custom-nav-link {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 24px;
+  color: #000 !important;
+  padding: 0;
+  font-style: italic;
+}
+
+/* 顶部导航里的下拉菜单整体样式 */
+.navbar .dropdown-menu {
+  border-radius: 0;
+  padding: 8px 0;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* 下拉项的文字样式 */
+.dropdown-item {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 16px;
+  padding: 8px 20px;
+  color: #000;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #f5f5f5;
+  color: #000;
+}
+
+.navbar .dropdown-toggle::after {
+  margin-left: 4px;
+}
+  
+/* ====== Footer 整体 ====== */
+.siff-footer {
+  margin-top: 80px;
+}
+
+/* 上半部分：三等分布局 */
+.footer-top {
+  background-color: #2f2f85;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 80px;
+}
+
+/* 三块区域等分 */
+.footer-logo,
+.footer-form,
+.footer-social {
+  flex: 1;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+}
+
+.footer-logo-img {
+  height: 150px;
+  width: auto;
+}
+
+/* 中间表单区域 */
+.footer-form {
+  max-width: 420px;
+  margin: 0 auto;          /* 居中 */
+  text-align: center;
+  color: #ffffff;
+}
+
+.footer-title {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.footer-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 4px;
+  border: none;
+  margin-bottom: 18px;
+}
+
+/* 橙色长条按钮 */
+.footer-btn {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 999px;
+  border: none;
+  background-color: #d77a22;
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer-btn:hover,
+.footer-btn:focus {
+  background-color: #c46c1e;
+}
+
+/* 右侧社交图标：横向并排 */
+.footer-social {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* 靠右 */
+  gap: 16px;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+}
+
+/* 下半部分版权区域 */
+.footer-bottom {
+  background-color: #3b2458;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 60px;
+  font-size:14px;
+}
+
+/* main part 1 2025 Events */
+
+/* 包含背景图的大卡片 */
+.event-hero-card {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../image/2025 event.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* 中间文字区域 */
+.event-hero-content {
+  padding: 40px 20px;
+}
+
+/* 大标题：2025 Events */
+.event-title {
+  font-family: "Kaushan Script", cursive;
+  font-size: 128px;
+  line-height: 1.1;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-decoration: none;
+  -webkit-text-stroke: 3px #E08132;
+  text-stroke: 3px #E08132;
+
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.event-subtitle {
+  font-family: "Kaushan Script", cursive;
+  font-size: 48px;
+  color: #ffffff;
+  margin-bottom: 24px;
+  text-decoration: none;
+  -webkit-text-stroke: 1.5px #2f2f85;
+  text-stroke: 1.5px #2f2f85;
+}
+
+/* 橙色 Buy Tickets! 按钮 */
+.event-btn {
+  font-family: "Kaushan Script", cursive;
+  background-color: #E08132;
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 10px 40px;
+  border: none;
+  font-weight: 700;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.event-btn:hover,
+.event-btn:focus {
+  background-color: #c46c1e;
+  color: #ffffff;
+}
+
+/*Current Films 区域（part 2）*/
+
+/* 区域整体外边距 */
+.current-films {
+  margin-top: 56px;
+  margin-bottom: 64px;
+}
+
+/* 标题：Current Films，使用 Merienda */
+.current-films-title {
+  font-family: "Merienda", cursive;
+  font-weight: 700;
+  font-size: 40px;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+/* 单个影片卡片通用样式 */
+.film-card {
+  border-radius: 24px;
+  padding: 24px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* 水平居中所有子元素 */
+  justify-content: flex-start;
+  text-align: center;      /* 文本居中 */
+}
+
+/* 三种不同背景色 */
+.film-card-peach {
+  background-color: #E08132;
+}
+
+.film-card-mint {
+  background-color: #60B146;
+}
+
+.film-card-blue {
+  background-color: #4798AD;
+}
+
+.film-poster {
+  width: 100%;
+  max-width: 330px;
+  height: 480px;          /* 固定高度，保证三张一样高 */
+  margin-bottom: 18px;
+  display: block;
+}
+
+.film-title {
+  font-family: "Merienda", cursive;
+  font-weight: 600;
+  font-size: 32px;
+  margin-bottom: 14px;
+  color: #000;
+  text-align: center;
+}
+
+
+.film-logline {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size:24px;
+  line-height: 1.5;
+  color: #000;
+  text-align: center;
+  max-width: 300px;
+  margin: 0 auto 20px;
+}
+
+/* 按钮区域：把按钮推到底部并居中 */
+.film-btn-wrapper {
+  margin-top: auto;      /* 把按钮推到卡片底部 */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* learn more 按钮（粉色胶囊） */
+.film-btn {
+  background-color: #ffffff;
+  font-family: "Times New Roman", Georgia, serif;
+  color: #000;
+  border-radius: 999px;
+  padding: 12px 65px;   /* 原来 8px 40px，这里加宽加高 */
+  border: none;
+  font-weight: 600;
+  font-size: 25px;      /* 字体也稍微大一点 */
+  text-transform: lowercase;
+  cursor: pointer;
+}
+
+.film-btn:hover,
+.film-btn:focus {
+  background-color: #fcd1c7;
+  color: #000;
+}
+
+/* Sophia Award 区域（part 3）*/
+.sophia-award-section {
+  margin-top: 64px;
+  margin-bottom: 64px;
+}
+
+/* 左侧图片 */
+.sophia-img {
+  width: 100%;
+  display: block;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+/* 右侧文字部分：整体居中排版 */
+.sophia-text {
+  text-align: center;
+  padding: 24px 32px;
+  background-image: url("../image/bg(red1).png");
+  background-size: cover;
+  background-position: center;
+  border-radius: 24px;
+}
+
+/* 标题：Sophia Award */
+.sophia-title {
+  font-family: "Kaushan Script", cursive;
+  font-size: 96px;
+  line-height: 1.1;
+  font-weight: 400;
+  margin-bottom: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  -webkit-text-stroke: 3px #E08132;
+  text-stroke: 3px #E08132;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* 正文说明文字 */
+.sophia-body {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 32px;
+  line-height: 1.6;
+  color: #000;
+  max-width: 520px;
+  margin: 0 auto 24px;    /* 居中 + 与按钮间隔 */
+  text-decoration: none;
+}
+
+/* 按钮外层：居中 */
+.sophia-btn-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* 橙色胶囊按钮：View Past Winner */
+.sophia-btn {
+  display: inline-block;
+  font-family: "Kaushan Script", cursive;
+  font-size: 32px;
+  font-weight: 700;
+  padding: 10px 40px;
+  border-radius: 999px;
+  border: none;
+  background-color: #E08132;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sophia-btn:hover,
+.sophia-btn:focus {
+  background-color: #c46c1e;
+  color: #ffffff;
+}
+
+/*Part 4：Participate 区域 */
+
+.participate-section {
+  margin-top: 56px;
+  margin-bottom: 64px;
+}
+
+/* 大背景卡片：圆角 + 背景图 + 半透明遮罩 */
+.participate-card {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 36px 32px 40px;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.45)),
+    url("../image/film.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* 标题：Participate，白字黑描边 */
+.participate-title {
+  font-family: "Merienda", cursive;
+  font-weight: 800;
+  font-size: 96px;
+  margin-bottom: 28px;
+  color: #ffffff;
+  text-decoration: none;
+  -webkit-text-stroke: 3px #000000;
+  text-stroke: 3px #000000;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.45);
+}
+
+.participate-row {
+  margin-top: 8px;
+}
+
+/* 白色胶囊按钮 */
+.participate-pill {
+  display: block;
+  width: 100%;                   /* 每个按钮占满自己那 1/3 的列 */
+  background-color: #ffffff;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font-family: "Times New Roman", Georgia, serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #000;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.participate-pill:hover,
+.participate-pill:focus {
+  background-color: #f5f5f5;
+}
+
+@media (max-width: 767.98px) {
+  /* homepage*/
+  .custom-nav {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .custom-nav-menu {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .custom-nav-menu .nav-item {
+    margin: 6px 0;
+  }
+
+  .event-hero-card {
+    min-height: 380px;
+  }
+
+  /* 内边距收紧一点 */
+  .event-hero-content {
+    padding: 24px 12px;
+  }
+
+  /* 2025 Events 标题在手机上缩小一些，描边也变细 */
+  .event-title {
+    font-size: 64px;              /* 从 128px 缩小一半左右 */
+    margin-bottom: 12px;
+    -webkit-text-stroke-width: 2px;
+    text-stroke-width: 2px;
+  }
+
+  /* 副标题文字略小一点，避免换行太乱 */
+  .event-subtitle {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    -webkit-text-stroke-width: 1px;  /* 手机上再细一点 */
+    text-stroke-width: 1px;
+  }
+
+  /* 按钮尺寸也稍微缩小一点 */
+  .event-btn {
+    padding: 8px 28px;
+    font-size:32px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 20px;
+  }
+
+  .footer-logo,
+  .footer-form,
+  .footer-social {
+    flex: unset;
+    width: 100%;
+  }
+
+  .footer-logo {
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .footer-social {
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .footer-bottom {
+    padding: 10px 20px;
+  }
+
+.current-films-title {
+    text-align: center;
+    font-size:96px;
+  }
+
+  .film-card {
+    padding: 20px 20px 28px;
+  }
+
+ .film-poster {
+    max-width: 330px;
+    height: 480px;
+  }
+
+  .film-logline {
+    max-width: 240px;
+  }
+
+  .sophia-award-section {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+
+  .sophia-title {
+    font-size: 72px;  
+    -webkit-text-stroke-width: 2px;
+    text-stroke-width: 2px;
+    margin-bottom: 12px;
+  }
+
+  .sophia-body {
+    font-size: 20px;
+    padding: 0 4px;
+  }
+
+  .sophia-text {
+    padding: 20px 16px;
+    margin-top: 8px;
+  }
+
+  .participate-card {
+    padding: 28px 18px 32px;
+  }
+
+  .participate-title {
+    font-size:72px;
+    -webkit-text-stroke-width: 2px;
+    text-stroke-width: 2px;
+  }
+
+  .participate-row {
+    row-gap: 12px;
+  }
+
+  .participate-pill {
+    padding: 12px 16px;
+    font-size:24px;
+  }
+}

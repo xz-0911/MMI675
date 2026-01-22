@@ -1,0 +1,373 @@
+/* 顶部导航栏整体 */
+.siff-logo {
+  height: 80px;
+  width: auto;
+}
+
+/* 自定义导航高度与左右留白 */
+.custom-nav {
+  padding-left: 40px;
+  padding-right: 40px;
+  min-height: 80px;
+}
+
+/* 中间菜单项的间距 */
+.custom-nav-menu .nav-item {
+  margin: 0 24px;
+}
+
+/* 导航文字样式：黑色、斜体、类似手写感 */
+.custom-nav-link {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 24px;
+  color: #000 !important;
+  padding: 0;
+  font-style: italic;
+}
+
+/* 顶部导航里的下拉菜单整体样式 */
+.navbar .dropdown-menu {
+  border-radius: 0;
+  padding: 8px 0;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* 下拉项的文字样式 */
+.dropdown-item {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 16px;
+  padding: 8px 20px;
+  color: #000;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #f5f5f5;
+  color: #000;
+}
+
+/* 让箭头（小三角）离文字稍微有点距离 */
+.navbar .dropdown-toggle::after {
+  margin-left: 4px;
+}
+  
+/* ====== Footer 整体 ====== */
+.siff-footer {
+  margin-top: 80px;
+}
+
+/* 上半部分：三等分布局 */
+.footer-top {
+  background-color: #2f2f85;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 80px;
+}
+
+/* 三块区域等分 */
+.footer-logo,
+.footer-form,
+.footer-social {
+  flex: 1;                 /* 各占 1/3 */
+}
+
+/* 左侧 logo 更大一些 */
+.footer-logo {
+  display: flex;
+  align-items: center;
+}
+
+.footer-logo-img {
+  height: 150px;
+  width: auto;
+}
+
+/* 中间表单区域 */
+.footer-form {
+  max-width: 420px;
+  margin: 0 auto;          /* 居中 */
+  text-align: center;
+  color: #ffffff;
+}
+
+.footer-title {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.footer-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 4px;
+  border: none;
+  margin-bottom: 18px;
+}
+
+/* 橙色长条按钮 */
+.footer-btn {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 999px;
+  border: none;
+  background-color: #d77a22;
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer-btn:hover,
+.footer-btn:focus {
+  background-color: #c46c1e;
+}
+
+/* 右侧社交图标：横向并排 */
+.footer-social {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* 靠右 */
+  gap: 16px;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+}
+
+/* 下半部分版权区域 */
+.footer-bottom {
+  background-color: #3b2458;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 60px;
+  font-size: 14px;
+}
+
+.sophia-info-section {
+  margin-top: 64px;
+  margin-bottom: 64px;
+}
+
+/* 左侧块：带水彩背景图，内部文字整体居中 */
+.sophia-info-left {
+  background-image: url("../image/bg(blue+purple).png");
+  background-size: contain; 
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 72px 48px;
+  max-width: 580px; 
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* 标题 */
+.sophia-info-title {
+  font-family: "Kaushan Script", cursive;
+  font-size: 84px;
+  line-height: 1.1;
+  font-weight: 400;                 /* 保持正常字重 */
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-decoration: none;
+  -webkit-text-stroke: 3px #E08132;
+  text-stroke: 3px #E08132;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* 正文文字 */
+.sophia-info-text {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size:24px;
+  line-height: 1.5;
+  color: #000;
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 20px;
+}
+
+/* 右侧图片：居中 + 圆角 */
+.sophia-info-img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 24px;
+}
+
+/* Winners 区域*/
+
+.winners-section {
+  margin-top: 64px;
+  margin-bottom: 64px;
+  text-align: center;
+}
+
+.winners-title {
+  position: relative;
+  display: inline-block;
+  padding: 32px 80px;
+  font-family: "Merienda", cursive;
+  font-weight: 700;
+  font-size: 36px; 
+  color: #000000;
+  background-image: url("../image/flag.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  width: 960px;
+  margin-bottom: 64px;
+}
+
+/* 左侧大卡片稍微宽一点 */
+.winner-card-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;  /* 在自己的高度内垂直居中 */
+  height: 100%;
+}
+
+
+/* 左侧大图尺寸 */
+.winner-img-main {
+  width: 500px;
+}
+
+/* 右侧小图尺寸（2x2） */
+.winner-img-small {
+  width:200px;
+}
+
+/* 名字：图片下面居中 */
+.winner-name {
+  margin-top: 8px;
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* 底部按钮区域 */
+.winners-btn-wrapper {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+/* 橙色大胶囊按钮 */
+.winners-btn {
+  display: inline-block;
+  padding: 12px 80px;
+  border-radius: 999px;
+  background-color: #E08132;
+  color: #000;
+  font-family: "Kaushan Script", cursive;
+  font-size:32px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.winners-btn:hover,
+.winners-btn:focus {
+  background-color: #c46c1e;
+  color: #000;
+}
+
+
+@media (max-width: 767.98px) {
+  /* homepage*/
+  .custom-nav {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .custom-nav-menu {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .custom-nav-menu .nav-item {
+    margin: 6px 0;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 20px;
+  }
+
+ .footer-logo,
+  .footer-form,
+  .footer-social {
+    flex: unset;
+    width: 100%;
+  }
+
+  .footer-logo {
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+
+  .footer-social {
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .footer-bottom {
+    padding: 10px 20px;
+  }
+
+  .sophia-info-section {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+
+  /* 上下堆叠时都居中 */
+  .sophia-info-left {
+    padding: 32px 20px;
+    max-width: 100%;
+  }
+
+  .sophia-info-title {
+    font-size:84px;
+  }
+
+  .sophia-info-text {
+    font-size:24px;
+  }
+
+  .sophia-info-img {
+    max-width: 100%;
+    margin-top: 8px;
+  }
+
+  .winners-section {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+
+  .winner-img-main {
+    max-width: 260px;
+    height: 300px;
+  }
+
+  .winner-img-small {
+    max-width: 130px;
+    height: 150px;
+  }
+
+  .winners-btn {
+    padding: 10px 40px;
+    font-size: 16px;
+  }
+}
